@@ -1,0 +1,16 @@
+{
+  "name": "地球図鑑 — 国・大地・資源",
+  "short_name": "地球図鑑",
+  "description": "世界の国々の名産・土地の性質・鉱物資源・農作物を、地図とクイズで学ぶ地理図鑑",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4efe4",
+  "theme_color": "#1d4e5f",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
